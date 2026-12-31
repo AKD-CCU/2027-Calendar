@@ -4,10 +4,10 @@
 <meta name="apple-mobile-web-app-title" content="2027 Calendar">
 <meta name="application-name" content="2027 Calendar">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Twelve months, twelve things in Kolkata with something to say. By Arpan Dastidar.">
+<meta name="description" content="Twelve months, twelve things in Calcutta with something to say. By Arpan Dastidar.">
 <link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-192.png"><meta name="theme-color" content="#211c19">
 <meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black">
-<meta property="og:type" content="website"><meta property="og:url" content="https://akd-ccu.github.io/2027-Calendar/"><meta property="og:title" content="One Year, One Day: a 2027 calendar"><meta property="og:description" content="Twelve months, twelve things in Kolkata with something to say. By Arpan Dastidar."><meta property="og:image" content="https://akd-ccu.github.io/2027-Calendar/preview.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website"><meta property="og:url" content="https://akd-ccu.github.io/2027-Calendar/"><meta property="og:title" content="One Year, One Day: a 2027 calendar"><meta property="og:description" content="Twelve months, twelve things in Calcutta with something to say. By Arpan Dastidar."><meta property="og:image" content="https://akd-ccu.github.io/2027-Calendar/preview.jpg?v=2"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <style>
 @font-face{font-family:'Rozha One';src:url(fonts/rozha-one-latin-400-normal.woff2) format('woff2');font-display:swap}@font-face{font-family:'Hind Siliguri';font-weight:400;src:url(fonts/hind-siliguri-latin-400-normal.woff2) format('woff2');font-display:swap}@font-face{font-family:'Hind Siliguri';font-weight:400;src:url(fonts/hind-siliguri-bengali-400-normal.woff2) format('woff2');font-display:swap;unicode-range:U+0951-0952,U+0964-0965,U+0980-09FE,U+200C-200D,U+20B9,U+25CC}@font-face{font-family:'Hind Siliguri';font-weight:500;src:url(fonts/hind-siliguri-latin-500-normal.woff2) format('woff2');font-display:swap}@font-face{font-family:'Hind Siliguri';font-weight:500;src:url(fonts/hind-siliguri-bengali-500-normal.woff2) format('woff2');font-display:swap;unicode-range:U+0951-0952,U+0964-0965,U+0980-09FE,U+200C-200D,U+20B9,U+25CC}@font-face{font-family:'Hind Siliguri';font-weight:600;src:url(fonts/hind-siliguri-latin-600-normal.woff2) format('woff2');font-display:swap}@font-face{font-family:'Hind Siliguri';font-weight:600;src:url(fonts/hind-siliguri-bengali-600-normal.woff2) format('woff2');font-display:swap;unicode-range:U+0951-0952,U+0964-0965,U+0980-09FE,U+200C-200D,U+20B9,U+25CC}
 :root{color-scheme:dark;--ink:#fff8e8;--deep:#211c19;--paper:#f6e6c2;--print:#3a2418;--red:#b01e2c;--gold:#f5b92e}
@@ -63,7 +63,7 @@ h1{font-size:clamp(46px,calc(62px - (700px - var(--h))*.11),62px);line-height:1;
 .when i{font-style:normal}
 .when{font-size:18px;font-weight:500;margin-top:2px}.when span{margin-left:8px;color:var(--bn)}
 .q{font-size:clamp(21px,min(6.9vw,calc(29px - (700px - var(--h))*.055)),29px);line-height:1.15;margin:auto 0 0}
-.who{font-size:15px;margin:4px 0 clamp(8px,calc(16px - (780px - var(--h))*.07),16px);color:#ffe2ae}
+.who{font-size:min(15px,4vw);margin:4px 0 clamp(8px,calc(16px - (780px - var(--h))*.07),16px);color:#ffe2ae}
 .grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));grid-template-rows:20px repeat(var(--rows),var(--row));row-gap:clamp(3px,calc(5px - (780px - var(--h))*.02),5px)}
 .grid b{font-size:13px;font-weight:500;text-align:center;line-height:17px;color:#e6dacb}
 /* one strip of tickets a week: punched at both ends, perforated between days */
@@ -143,31 +143,31 @@ const PAGES=[
   days:31,lead:4,rows:5,hol:[1,23,26],moon:{8:'new',22:'full'},tag:{1:'New Year',8:'New moon',22:'Full moon',23:'Netaji Jayanti',26:'Republic Day'}},
  {key:'feb',name:'February',hour:'Misty early morning',bn:'যাই যাই শীত',pic:'feb.webp?v=57bbbd15',at:'50% 47%',wall:'feb_wall.jpg?v=51170f83',quick:'feb_quick.webp?v=d4bda6b5',
   alt:'The dome of the Victoria Memorial rising out of thick morning mist over the Maidan',
-  q:['“Every morning I steal','the Victoria. By nine,','I have to give it back.”'],who:'The mist, at the Victoria Memorial, Kolkata',
+  q:['“Every morning I steal','the Victoria. By nine,','I have to give it back.”'],who:'The mist, at the Victoria Memorial, Calcutta',
   days:28,lead:0,rows:4,hol:[11,21],moon:{6:'new',21:'full'},tag:{6:'New moon',11:'Saraswati Puja',21:'International|Mother|Language Day'}},
  {key:'mar',name:'March',hour:'Spring morning',bn:'রংমাখা সকাল',pic:'mar.webp?v=1ba1a263',at:'70% 78%',wall:'mar_wall.jpg?v=bed32eff',quick:'mar_quick.webp?v=59f653e9',
-  alt:'A man reading a newspaper on the red ledge of an old orange house in a Kolkata lane, with pink colour powder on the road',
-  q:['“They sit on me and solve','the world’s problems.','The world hasn’t noticed.”'],who:'The rowak, the ledge outside an old Kolkata house',
+  alt:'A man reading a newspaper on the red ledge of an old orange house in a Calcutta lane, with pink colour powder on the road',
+  q:['“They sit on me and solve','the world’s problems.','The world hasn’t noticed.”'],who:'The rowak, the ledge outside an old Calcutta house',
   days:31,lead:0,rows:5,hol:[6,10,22,23,26],moon:{8:'new',22:'full'},tag:{6:'Maha Shivratri',8:'New moon',10:'Eid-ul- Fitr',22:'Dol Jatra',23:'Holi',26:'Good Friday'}},
  {key:'apr',name:'April',hour:'Warm late morning',bn:'নতুন খাতা',pic:'apr.webp?v=2ed7b5e7',at:'50% 72%',wall:'apr_wall.jpg?v=a7fa7fa0',quick:'apr_quick.webp?v=8caa2de5',
   alt:'A small clay cup of milky tea steaming on a wooden bench, with two men leaning in to talk behind it',
   q:['“I live for five minutes.','The gossip is worth it.”'],who:'The bhar, a clay tea cup used once, then broken',
   days:30,lead:3,rows:5,hol:[14,15,19],moon:{7:'new',21:'full'},tag:{7:'New moon',14:'Ambedkar Jayanti',15:'Poila Boishakh',19:'Mahavir Jayanti',21:'Full moon'}},
  {key:'may',name:'May',hour:'Summer noon',bn:'কাঠফাটা রোদ',pic:'may.webp?v=1bd8d600',at:'50% 62%',wall:'may_wall.jpg?v=0a0f662c',quick:'may_quick.webp?v=1f989d80',
-  alt:'A coconut seller squinting through the spray as he slices open a green coconut beside his cart, on an old Kolkata street',
-  q:['“I don’t open up easily.','In May, everybody tries.”'],who:'The daab, a green coconut, Kolkata’s summer drink',
+  alt:'A coconut seller squinting through the spray as he slices open a green coconut beside his cart, on an old Calcutta street',
+  q:['“I don’t open up easily.','In May, everybody tries.”'],who:'The daab, a green coconut, Calcutta’s summer drink',
   days:31,lead:5,rows:6,hol:[1,9,17,20],moon:{6:'new',20:'full'},tag:{1:'May Day',6:'New moon',9:'Rabindra Jayanti',17:'Eid-ul- Zuha',20:'Buddha Purnima'}},
  {key:'jun',name:'June',hour:'First rain',bn:'অবশেষে বৃষ্টি',pic:'jun.webp?v=1091f925',at:'20% 55%',wall:'jun_wall.jpg?v=9591c9ee',quick:'jun_quick.webp?v=de7c031f',
   alt:'A bookseller reading among stacks of old books in his roadside stall while a man with a black umbrella walks past in the rain',
-  q:['“Someone wrote ‘forever’','inside me. I cost','forty rupees now.”'],who:'A second-hand book store, College Street, Kolkata',
+  q:['“Someone wrote ‘forever’','inside me. I cost','forty rupees now.”'],who:'A second-hand book store, College Street, Calcutta',
   days:30,lead:1,rows:5,hol:[10,16],moon:{5:'new',19:'full'},tag:{5:'New moon',10:'Jamai Shashti',16:'Muharram',19:'Full moon'}},
  {key:'jul',name:'July',hour:'Monsoon afternoon',bn:'আজ খিচুড়ি হোক',pic:'jul.webp?v=1a10727f',at:'50% 56%',wall:'jul_wall.jpg?v=7b05eb6a',quick:'jul_quick.webp?v=94ffe0d8',
-  alt:'A yellow Ambassador taxi throwing up water as it drives through a flooded Kolkata road, with a blue bus behind it',
-  q:['“I’ve refused half this city.','One shower and they all','want me back.”'],who:'The yellow taxi, on a flooded Kolkata road',
+  alt:'A yellow Ambassador taxi throwing up water as it drives through a flooded Calcutta road, with a blue bus behind it',
+  q:['“I’ve refused half this city.','One shower and they all','want me back.”'],who:'The yellow taxi, on a flooded Calcutta road',
   days:31,lead:3,rows:5,hol:[5],moon:{4:'new',18:'full'},tag:{4:'New moon',5:'Rath Yatra',18:'Full moon'}},
  {key:'aug',name:'August',hour:'Humid late afternoon',bn:'কাদামাঠের বিকেল',pic:'aug.webp?v=b9423a0a',at:'48% 60%',wall:'aug_wall.jpg?v=26631399',quick:'aug_quick.webp?v=c1986254',
   alt:'A player in mid-air doing an overhead kick on a waterlogged field, with an old red and gold scarf tied round a bamboo goalpost',
-  q:['“He never washes me.','The luck might come off.”'],who:'The lucky scarf, Kolkata Maidan, after the rain',
+  q:['“He never washes me.','The luck might come off.”'],who:'The lucky scarf, Calcutta Maidan, after the rain',
   days:31,lead:6,rows:6,hol:[15,17],moon:{2:'new',17:'full'},tag:{2:'New moon',15:'Independence Day',17:'Raksha Bandhan'}},
  {key:'sep',name:'September',hour:'Autumn golden hour',bn:'পুজো আসছে',pic:'sep.webp?v=b27821a1',at:'55% 58%',wall:'sep_wall.jpg?v=7685ada8',quick:'sep_quick.webp?v=152cb88b',
   alt:'An artisan’s hand painting the eyes of an unfinished yellow clay idol in a Kumartuli workshop',
@@ -175,11 +175,11 @@ const PAGES=[
   days:30,lead:2,rows:5,hol:[17,29],moon:{30:'new',16:'full'},tag:{16:'Full moon',17:'Vishwakarma Puja',29:'Mahalaya',30:'New moon'}},
  {key:'oct',name:'October',hour:'Festival dusk',bn:'ঢাকে কাঠি',pic:'oct.webp?v=a0c745a3',at:'60% 62%',wall:'oct_wall.jpg?v=b3bc5503',quick:'oct_quick.webp?v=480ba26c',
   alt:'A dhaaki beating his large feathered drum in front of a lit Durga Puja pandal at dusk',
-  q:['“I’m quiet for eleven months.','You’d be loud too.”'],who:'The dhaak, Durga Puja, Kolkata',
+  q:['“I’m quiet for eleven months.','You’d be loud too.”'],who:'The dhaak, Durga Puja, Calcutta',
   days:31,lead:4,rows:5,hol:[2,6,7,8,9,10,15,28,29,31],moon:{15:'full',29:'new'},tag:{2:'Gandhi Jayanti',6:'Maha Saptami',7:'Maha Ashtami',8:'Maha Nabami',9:'Maha|Nabami,|Dussehra',10:'Vijaya Dashami',15:'Lakshmi Puja',28:'Kali Puja',29:'Diwali',31:'Bhai Phonta'}},
  {key:'nov',name:'November',hour:'Late autumn evening',bn:'হিম পড়ছে',pic:'nov.webp?v=6283cdb5',at:'30% 74%',wall:'nov_wall.jpg?v=dccc5e61',quick:'nov_quick.webp?v=298831e3',
-  alt:'A nearly full moon rising between two blocks of flats in Kolkata, with a few windows lit',
-  q:['“People ask me when','they’ll get married.','I am a rock.”'],who:'The moon, over a Kolkata terrace',
+  alt:'A nearly full moon rising between two blocks of flats in Calcutta, with a few windows lit',
+  q:['“People ask me when','they’ll get married.','I am a rock.”'],who:'The moon, over a Calcutta terrace',
   days:30,lead:0,rows:5,hol:[4,14],moon:{14:'full',28:'new'},tag:{4:'Chhath Puja',14:'Guru|Nanak|Jayanti',28:'New moon'}},
  {key:'dec',name:'December',hour:'Winter night',bn:'বড়দিনের আলো',pic:'dec.webp?v=3e6be981',at:'46% 82%',wall:'dec_wall.jpg?v=74ebbc9f',quick:'dec_quick.webp?v=64ee930f',
   alt:'A yellow Ambassador taxi waiting under the Christmas lights on Park Street at night',
@@ -240,7 +240,7 @@ function fit(){
 addEventListener('resize',fit);if(window.visualViewport)visualViewport.addEventListener('resize',fit);document.fonts.ready.then(fit);
 document.querySelectorAll('[data-x]').forEach(b=>b.onclick=()=>b.closest('dialog').close());
 document.querySelectorAll('dialog').forEach(d=>d.onclick=e=>{if(e.target===d)d.close()});
-// the hours follow Kolkata's own sunrise and sunset
+// the hours follow Calcutta's own sunrise and sunset
 const Y=[['January','Winter dawn','6.15 am'],['February','Misty early morning','7.00 am'],['March','Spring morning','8.30 am'],['April','Warm late morning','10.30 am'],['May','Summer noon','12 noon'],['June','First rain','2.00 pm'],['July','Monsoon afternoon','3.30 pm'],['August','Humid late afternoon','4.30 pm'],['September','Autumn golden hour','5.00 pm'],['October','Festival dusk','5.30 pm'],['November','Late autumn evening','7.30 pm'],['December','Winter night','11.00 pm']];
 const next=()=>PAGES.length<12?`Tap an open month. ${Y[PAGES.length][0]} opens on 1 ${Y[PAGES.length][0]}.`:'Tap any month.';
 function list(n){$('ms').innerHTML=Y.map(([m,p,h],i)=>i===n?`<button class="now" data-i="${i}" aria-current="true"><b>${m}</b><span>${p}, ${h}</span><img src="${PAGES[i].pic}" alt="" style="object-position:${PAGES[i].at}"></button>`:`<button data-i="${i}" class="${PAGES[i]?'':'shut'}"><b>${m}</b><span>${p}</span><span>${h}</span></button>`).join('');$('lock').textContent=next()}
