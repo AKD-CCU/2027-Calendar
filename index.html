@@ -105,7 +105,7 @@ dialog::backdrop{background:#0c0a09cc}
 .in{padding:10px 18px 24px}
 .hd{display:flex;justify-content:space-between;align-items:center;gap:16px}
 .in h2{font-size:28px;line-height:1.1}.in p{margin:8px 0 14px;max-width:44ch}
-#wall{display:block;height:min(74svh,844px);width:auto;max-width:100%;margin:4px auto 0;-webkit-touch-callout:default;border:6px solid #f4ead2;background:var(--soft) center/100% 100% padding-box}
+#wall{display:block;height:min(74svh,844px);width:auto;max-width:100%;margin:4px auto 0;-webkit-touch-callout:default;border:6px solid #f4ead2;background:center/100% 100% padding-box}
 #dAll{height:100svh;background:#211c19}
 #dHome p{margin:0}#dHome .app{display:flex;gap:14px;align-items:center;margin:14px 0 20px}#dHome .app img{border-radius:14px;flex:none}#dHome .app b{font-size:18px;font-weight:600}
 #dHome h3{font-size:16px;font-weight:600;margin:0 0 4px;color:#ffe2ae}#dHome ol{margin:0 0 20px;padding-left:22px}#dHome li{padding:4px 0 4px 4px}
@@ -137,51 +137,51 @@ h2:focus{outline:0}
 const $=i=>document.getElementById(i);
 // days, lead = blank days before the 1st (weeks start on Monday). Moon dates are in Indian time.
 const PAGES=[
- {key:'jan',name:'January',hour:'Winter dawn',bn:'শীতের ভোর',pic:'jan.webp?v=02280622',at:'70% 79%',wall:'wall.jpg?v=2c0d9131',
+ {key:'jan',name:'January',hour:'Winter dawn',bn:'শীতের ভোর',pic:'jan.webp?v=02280622',at:'70% 79%',wall:'wall.jpg?v=2c0d9131',quick:'jan_quick.webp?v=712a0593',
   alt:'A yellow taxi overtaking an old cream and blue tram on Howrah Bridge at dawn, in the style of a 1980s print',
   q:['“Everyone overtakes me.','Nobody gets a better view.”'],who:'The tram, crossing Howrah Bridge, 1980s',
   days:31,lead:4,rows:5,hol:[1,23,26],moon:{8:'new',22:'full'},tag:{1:'New Year',8:'New moon',22:'Full moon',23:'Netaji Jayanti',26:'Republic Day'}},
- {key:'feb',name:'February',hour:'Misty early morning',bn:'যাই যাই শীত',pic:'feb.webp?v=57bbbd15',at:'50% 47%',wall:'feb_wall.jpg?v=51170f83',
+ {key:'feb',name:'February',hour:'Misty early morning',bn:'যাই যাই শীত',pic:'feb.webp?v=57bbbd15',at:'50% 47%',wall:'feb_wall.jpg?v=51170f83',quick:'feb_quick.webp?v=d4bda6b5',
   alt:'The dome of the Victoria Memorial rising out of thick morning mist over the Maidan',
   q:['“Every morning I steal','the Victoria. By nine,','I have to give it back.”'],who:'The mist, at the Victoria Memorial, Kolkata',
   days:28,lead:0,rows:4,hol:[11,21],moon:{6:'new',21:'full'},tag:{6:'New moon',11:'Saraswati Puja',21:'International|Mother|Language Day'}},
- {key:'mar',name:'March',hour:'Spring morning',bn:'রংমাখা সকাল',pic:'mar.webp?v=1ba1a263',at:'70% 78%',wall:'mar_wall.jpg?v=bed32eff',
+ {key:'mar',name:'March',hour:'Spring morning',bn:'রংমাখা সকাল',pic:'mar.webp?v=1ba1a263',at:'70% 78%',wall:'mar_wall.jpg?v=bed32eff',quick:'mar_quick.webp?v=59f653e9',
   alt:'A man reading a newspaper on the red ledge of an old orange house in a Kolkata lane, with pink colour powder on the road',
   q:['“They sit on me and solve','the world’s problems.','The world hasn’t noticed.”'],who:'The rowak, the ledge outside an old Kolkata house',
   days:31,lead:0,rows:5,hol:[6,10,22,23,26],moon:{8:'new',22:'full'},tag:{6:'Maha Shivratri',8:'New moon',10:'Eid-ul- Fitr',22:'Dol Jatra',23:'Holi',26:'Good Friday'}},
- {key:'apr',name:'April',hour:'Warm late morning',bn:'নতুন খাতা',pic:'apr.webp?v=2ed7b5e7',at:'50% 72%',wall:'apr_wall.jpg?v=a7fa7fa0',
+ {key:'apr',name:'April',hour:'Warm late morning',bn:'নতুন খাতা',pic:'apr.webp?v=2ed7b5e7',at:'50% 72%',wall:'apr_wall.jpg?v=a7fa7fa0',quick:'apr_quick.webp?v=8caa2de5',
   alt:'A small clay cup of milky tea steaming on a wooden bench, with two men leaning in to talk behind it',
   q:['“I live for five minutes.','The gossip is worth it.”'],who:'The bhar, a clay tea cup used once, then broken',
   days:30,lead:3,rows:5,hol:[14,15,19],moon:{7:'new',21:'full'},tag:{7:'New moon',14:'Ambedkar Jayanti',15:'Poila Boishakh',19:'Mahavir Jayanti',21:'Full moon'}},
- {key:'may',name:'May',hour:'Summer noon',bn:'কাঠফাটা রোদ',pic:'may.webp?v=1bd8d600',at:'50% 62%',wall:'may_wall.jpg?v=0a0f662c',
+ {key:'may',name:'May',hour:'Summer noon',bn:'কাঠফাটা রোদ',pic:'may.webp?v=1bd8d600',at:'50% 62%',wall:'may_wall.jpg?v=0a0f662c',quick:'may_quick.webp?v=1f989d80',
   alt:'A coconut seller squinting through the spray as he slices open a green coconut beside his cart, on an old Kolkata street',
   q:['“I don’t open up easily.','In May, everybody tries.”'],who:'The daab, a green coconut, Kolkata’s summer drink',
   days:31,lead:5,rows:6,hol:[1,9,17,20],moon:{6:'new',20:'full'},tag:{1:'May Day',6:'New moon',9:'Rabindra Jayanti',17:'Eid-ul- Zuha',20:'Buddha Purnima'}},
- {key:'jun',name:'June',hour:'First rain',bn:'অবশেষে বৃষ্টি',pic:'jun.webp?v=1091f925',at:'20% 55%',wall:'jun_wall.jpg?v=9591c9ee',
+ {key:'jun',name:'June',hour:'First rain',bn:'অবশেষে বৃষ্টি',pic:'jun.webp?v=1091f925',at:'20% 55%',wall:'jun_wall.jpg?v=9591c9ee',quick:'jun_quick.webp?v=de7c031f',
   alt:'A bookseller reading among stacks of old books in his roadside stall while a man with a black umbrella walks past in the rain',
   q:['“Someone wrote ‘forever’','inside me. I cost','forty rupees now.”'],who:'A second-hand book store, College Street, Kolkata',
   days:30,lead:1,rows:5,hol:[10,16],moon:{5:'new',19:'full'},tag:{5:'New moon',10:'Jamai Shashti',16:'Muharram',19:'Full moon'}},
- {key:'jul',name:'July',hour:'Monsoon afternoon',bn:'আজ খিচুড়ি হোক',pic:'jul.webp?v=1a10727f',at:'50% 56%',wall:'jul_wall.jpg?v=7b05eb6a',
+ {key:'jul',name:'July',hour:'Monsoon afternoon',bn:'আজ খিচুড়ি হোক',pic:'jul.webp?v=1a10727f',at:'50% 56%',wall:'jul_wall.jpg?v=7b05eb6a',quick:'jul_quick.webp?v=94ffe0d8',
   alt:'A yellow Ambassador taxi throwing up water as it drives through a flooded Kolkata road, with a blue bus behind it',
   q:['“I’ve refused half this city.','One shower and they all','want me back.”'],who:'The yellow taxi, on a flooded Kolkata road',
   days:31,lead:3,rows:5,hol:[5],moon:{4:'new',18:'full'},tag:{4:'New moon',5:'Rath Yatra',18:'Full moon'}},
- {key:'aug',name:'August',hour:'Humid late afternoon',bn:'কাদামাঠের বিকেল',pic:'aug.webp?v=b9423a0a',at:'48% 60%',wall:'aug_wall.jpg?v=26631399',
+ {key:'aug',name:'August',hour:'Humid late afternoon',bn:'কাদামাঠের বিকেল',pic:'aug.webp?v=b9423a0a',at:'48% 60%',wall:'aug_wall.jpg?v=26631399',quick:'aug_quick.webp?v=c1986254',
   alt:'A player in mid-air doing an overhead kick on a waterlogged field, with an old red and gold scarf tied round a bamboo goalpost',
   q:['“He never washes me.','The luck might come off.”'],who:'The lucky scarf, Kolkata Maidan, after the rain',
   days:31,lead:6,rows:6,hol:[15,17],moon:{2:'new',17:'full'},tag:{2:'New moon',15:'Independence Day',17:'Raksha Bandhan'}},
- {key:'sep',name:'September',hour:'Autumn golden hour',bn:'পুজো আসছে',pic:'sep.webp?v=b27821a1',at:'55% 58%',wall:'sep_wall.jpg?v=7685ada8',
+ {key:'sep',name:'September',hour:'Autumn golden hour',bn:'পুজো আসছে',pic:'sep.webp?v=b27821a1',at:'55% 58%',wall:'sep_wall.jpg?v=7685ada8',quick:'sep_quick.webp?v=152cb88b',
   alt:'An artisan’s hand painting the eyes of an unfinished yellow clay idol in a Kumartuli workshop',
   q:['“Paint my eyes last.','I want to be surprised.”'],who:'The idol, Kumartuli, weeks before Puja',
   days:30,lead:2,rows:5,hol:[17,29],moon:{30:'new',16:'full'},tag:{16:'Full moon',17:'Vishwakarma Puja',29:'Mahalaya',30:'New moon'}},
- {key:'oct',name:'October',hour:'Festival dusk',bn:'ঢাকে কাঠি',pic:'oct.webp?v=a0c745a3',at:'60% 62%',wall:'oct_wall.jpg?v=b3bc5503',
+ {key:'oct',name:'October',hour:'Festival dusk',bn:'ঢাকে কাঠি',pic:'oct.webp?v=a0c745a3',at:'60% 62%',wall:'oct_wall.jpg?v=b3bc5503',quick:'oct_quick.webp?v=480ba26c',
   alt:'A dhaaki beating his large feathered drum in front of a lit Durga Puja pandal at dusk',
   q:['“I’m quiet for eleven months.','You’d be loud too.”'],who:'The dhaak, Durga Puja, Kolkata',
   days:31,lead:4,rows:5,hol:[2,6,7,8,9,10,15,28,29,31],moon:{15:'full',29:'new'},tag:{2:'Gandhi Jayanti',6:'Maha Saptami',7:'Maha Ashtami',8:'Maha Nabami',9:'Maha|Nabami,|Dussehra',10:'Vijaya Dashami',15:'Lakshmi Puja',28:'Kali Puja',29:'Diwali',31:'Bhai Phonta'}},
- {key:'nov',name:'November',hour:'Late autumn evening',bn:'হিম পড়ছে',pic:'nov.webp?v=6283cdb5',at:'30% 74%',wall:'nov_wall.jpg?v=dccc5e61',
+ {key:'nov',name:'November',hour:'Late autumn evening',bn:'হিম পড়ছে',pic:'nov.webp?v=6283cdb5',at:'30% 74%',wall:'nov_wall.jpg?v=dccc5e61',quick:'nov_quick.webp?v=298831e3',
   alt:'A nearly full moon rising between two blocks of flats in Kolkata, with a few windows lit',
   q:['“People ask me when','they’ll get married.','I am a rock.”'],who:'The moon, over a Kolkata terrace',
   days:30,lead:0,rows:5,hol:[4,14],moon:{14:'full',28:'new'},tag:{4:'Chhath Puja',14:'Guru|Nanak|Jayanti',28:'New moon'}},
- {key:'dec',name:'December',hour:'Winter night',bn:'বড়দিনের আলো',pic:'dec.webp?v=3e6be981',at:'46% 82%',wall:'dec_wall.jpg?v=74ebbc9f',
+ {key:'dec',name:'December',hour:'Winter night',bn:'বড়দিনের আলো',pic:'dec.webp?v=3e6be981',at:'46% 82%',wall:'dec_wall.jpg?v=74ebbc9f',quick:'dec_quick.webp?v=64ee930f',
   alt:'A yellow Ambassador taxi waiting under the Christmas lights on Park Street at night',
   q:['“We’re the same every year.','You still look up.”'],who:'The lights, Park Street, Christmas',
   days:31,lead:2,rows:5,hol:[25,31],moon:{13:'full',28:'new'},tag:{13:'Full moon',25:'Christmas Day',28:'New moon',31:'New Year’s|Eve'}}];
@@ -205,9 +205,10 @@ let cur=-1;
 const got=PAGES.map(()=>0);let busy=0;// 0 waiting, 1 loading, 2 ready
 // the lock screen opens at full size with its soft preview; the picture itself is fetched beforehand, once the months are in
 const kept={};let wait;
-const early=()=>{const u=PAGES[cur].wall;if(!kept[u]){const g=kept[u]=new Image();g.onerror=()=>delete kept[u];g.src=u}};
+const quick=()=>{const u=PAGES[cur].quick;if(!kept[u]){const g=kept[u]=new Image();g.fetchPriority='high';g.onerror=()=>delete kept[u];g.src=u}};
+const early=()=>{quick();const u=PAGES[cur].wall;if(!kept[u]){const g=kept[u]=new Image();g.onerror=()=>delete kept[u];g.src=u}};
 const soon=()=>{clearTimeout(wait);wait=setTimeout(()=>{if(got.every(x=>x===2))early()},700)};
-function wall(){const g=$('wall'),m=PAGES[cur];if(g.dataset.k===m.key&&g.naturalWidth)return;g.dataset.k=m.key;g.removeAttribute('src');g.style.setProperty('--soft',`url(data:image/webp;base64,${SOFTW[m.key]})`);
+function wall(){const g=$('wall'),m=PAGES[cur];if(g.dataset.k===m.key&&g.naturalWidth)return;g.dataset.k=m.key;g.removeAttribute('src');g.style.backgroundImage=`url(${m.quick}),url(data:image/webp;base64,${SOFTW[m.key]})`;
  let n=0;g.onerror=()=>{if(n++<6&&g.dataset.k===m.key)setTimeout(()=>{if(g.dataset.k===m.key)g.src=m.wall+(m.wall.includes('?')?'&':'?')+'r='+n},700*n)};g.src=m.wall}
 P.addEventListener('pointerdown',e=>{if(e.target.closest('[data-open=dWall]'))early()});
 const near=()=>PAGES.map((_,i)=>i).filter(i=>!got[i]).sort((a,b)=>far(a)-far(b))[0],far=i=>i>=cur?(i-cur)*2-1:(cur-i)*2;
@@ -216,7 +217,7 @@ function queue(){
  if(!got[cur])load(cur)}
 function load(i,tries=0){
  const g=secs[i].querySelector('.pic img');if(!tries){got[i]=1;busy++}
- g.onload=async()=>{try{await g.decode()}catch{}g.classList.add('ready');got[i]=2;busy--;queue();soon()};
+ g.onload=async()=>{try{await g.decode()}catch{}g.classList.add('ready');got[i]=2;busy--;if(i===cur)quick();queue();soon()};
  g.onerror=()=>setTimeout(()=>load(i,tries+1),Math.min(8000,600*2**tries));
  g.src=PAGES[i].pic+(tries?(PAGES[i].pic.includes('?')?'&':'?')+'r='+tries:'')}
 // the month on screen: its colours, its lock screen, and its neighbours' pictures ready for the next swipe
@@ -224,7 +225,7 @@ function show(n){
  if(n===cur)return;cur=n;const m=PAGES[n];
  document.documentElement.classList.remove(...PAGES.map(p=>p.key));document.documentElement.classList.add(m.key);
  secs.forEach((s,i)=>{s.classList.toggle('cur',i===n);s.inert=i!==n;});queue();
- $('wall').alt=m.name+' lock screen picture';list(n);soon()}
+ $('wall').alt=m.name+' lock screen picture';list(n);if(got[n]===2)quick();soon()}
 const to=(n,glide)=>{P.scrollTo({left:n*P.clientWidth,behavior:glide&&!calm?'smooth':'instant'});if(!glide)show(n)};
 P.addEventListener('scroll',()=>{document.documentElement.classList.remove('hint');show(Math.max(0,Math.min(11,Math.round(P.scrollLeft/P.clientWidth))))},{passive:true});
 P.onclick=e=>{const g=e.target.closest('.go'),o=e.target.closest('[data-open]');if(g)to(cur+(g.classList.contains('next')?1:-1),true);if(o){if(o.dataset.open==='dAll')$('lock').textContent=next();if(o.dataset.open==='dWall')wall();$(o.dataset.open).showModal()}};
