@@ -1,0 +1,9 @@
+const C='cal-2027',SHELL=["./", "manifest.webmanifest", "icon-192.png", "icon-180.png", "fonts/hind-siliguri-bengali-400-normal.woff2", "fonts/hind-siliguri-bengali-500-normal.woff2", "fonts/hind-siliguri-bengali-600-normal.woff2", "fonts/hind-siliguri-latin-400-normal.woff2", "fonts/hind-siliguri-latin-500-normal.woff2", "fonts/hind-siliguri-latin-600-normal.woff2", "fonts/rozha-one-latin-400-normal.woff2"],PICS=["scene.jpg", "back.jpg", "wall.jpg", "feb.jpg", "feb_back.jpg", "feb_wall.jpg", "mar.jpg", "mar_back.jpg", "mar_wall.jpg", "apr.jpg", "apr_back.jpg", "apr_wall.jpg", "may.jpg", "may_back.jpg", "may_wall.jpg", "jun.jpg", "jun_back.jpg", "jun_wall.jpg", "jul.jpg", "jul_back.jpg", "jul_wall.jpg", "aug.jpg", "aug_back.jpg", "aug_wall.jpg", "sep.jpg", "sep_back.jpg", "sep_wall.jpg", "oct.jpg", "oct_back.jpg", "oct_wall.jpg", "nov.jpg", "nov_back.jpg", "nov_wall.jpg", "dec.jpg", "dec_back.jpg", "dec_wall.jpg"];
+addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(SHELL)).then(()=>skipWaiting())));
+addEventListener('activate',e=>e.waitUntil(clients.claim()));
+// on the home screen: keep every month and lock screen picture for use without internet
+addEventListener('message',e=>{if(e.data==='keep')e.waitUntil(caches.open(C).then(async c=>{for(const p of PICS)if(!await c.match(p))await c.add(p).catch(()=>{})}))});
+addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET'||new URL(r.url).origin!==location.origin)return;
+ const fresh=()=>fetch(r).then(x=>{if(x.ok){const y=x.clone();caches.open(C).then(c=>c.put(r.mode==='navigate'?'./':r,y))}return x});
+ if(r.mode==='navigate')e.respondWith(fresh().catch(()=>caches.match('./')));
+ else e.respondWith(caches.match(r).then(h=>{const f=fresh();if(h){e.waitUntil(f.catch(()=>{}));return h}return f}))});

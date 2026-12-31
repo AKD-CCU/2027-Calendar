@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>2027 Calendar</title>
+<meta name="apple-mobile-web-app-title" content="2027 Calendar">
+<meta name="application-name" content="2027 Calendar">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Twelve months, twelve things in Kolkata with something to say. By Arpan Dastidar.">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-192.png"><meta name="theme-color" content="#211c19">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta property="og:type" content="website"><meta property="og:url" content="https://akd-ccu.github.io/2027-calendar/"><meta property="og:title" content="One Year, One Day: a 2027 calendar"><meta property="og:description" content="Twelve months, twelve things in Kolkata with something to say. By Arpan Dastidar."><meta property="og:image" content="https://akd-ccu.github.io/2027-calendar/preview.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<style>
+@font-face{font-family:'Rozha One';src:url(fonts/rozha-one-latin-400-normal.woff2) format('woff2');font-display:swap}@font-face{font-family:'Hind Siliguri';font-weight:400;src:url(fonts/hind-siliguri-latin-400-normal.woff2) format('woff2');font-display:swap}@font-face{font-family:'Hind Siliguri';font-weight:400;src:url(fonts/hind-siliguri-bengali-400-normal.woff2) format('woff2');font-display:swap;unicode-range:U+0951-0952,U+0964-0965,U+0980-09FE,U+200C-200D,U+20B9,U+25CC}@font-face{font-family:'Hind Siliguri';font-weight:500;src:url(fonts/hind-siliguri-latin-500-normal.woff2) format('woff2');font-display:swap}@font-face{font-family:'Hind Siliguri';font-weight:500;src:url(fonts/hind-siliguri-bengali-500-normal.woff2) format('woff2');font-display:swap;unicode-range:U+0951-0952,U+0964-0965,U+0980-09FE,U+200C-200D,U+20B9,U+25CC}@font-face{font-family:'Hind Siliguri';font-weight:600;src:url(fonts/hind-siliguri-latin-600-normal.woff2) format('woff2');font-display:swap}@font-face{font-family:'Hind Siliguri';font-weight:600;src:url(fonts/hind-siliguri-bengali-600-normal.woff2) format('woff2');font-display:swap;unicode-range:U+0951-0952,U+0964-0965,U+0980-09FE,U+200C-200D,U+20B9,U+25CC}
+:root{color-scheme:dark;--ink:#fff8e8;--deep:#211c19;--paper:#f6e6c2;--print:#3a2418;--red:#b01e2c;--gold:#f5b92e}
+*{box-sizing:border-box;min-width:0}
+html{background:var(--deep)}
+body{margin:0;background:var(--deep);color:var(--ink);font:16px/1.4 "Hind Siliguri",system-ui,sans-serif;overflow-x:clip}
+h1,h2,.q{font-family:"Rozha One",Georgia,serif;font-weight:400;margin:0}
+button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+:root{--num:#3a2418;--d:33 28 25;--title:#fff8e8;--bn:#ffe2ae;--paper:#ecdcb6;--holi:#eab13c;--back:url(back.jpg);--shade:linear-gradient(#131a26bf,#131a2666 120px,#131a2600 220px)}
+:root.feb{--d:24 33 28;--deep:#18211c;--title:#1d2e39;--bn:#7e2f2e;--paper:#e6e1cf;--holi:#eab13c;--num:#1d2d38;--back:url(feb_back.jpg);--shade:linear-gradient(#0000,#0000)}
+.feb main{--wheels:.387;--fit:.882}
+:root.mar{--d:36 25 22;--deep:#241916;--title:#2f2320;--bn:#96203f;--paper:#efe2c6;--holi:#eea0b4;--num:#33231e;--back:url(mar_back.jpg);--fade:89%;--shade:radial-gradient(82% 205px at 16% 74px,#f6f1e7ee 0,#f6f1e7d6 48%,#f6f1e700 100%),linear-gradient(#f6f1e7dc 0,#f6f1e7b8 38px,#f6f1e700 84px)}
+.mar main{--text:436px;--wheels:.215;--fit:.74}
+:root.apr{--d:27 20 17;--deep:#1b1411;--paper:#eedfc0;--holi:#b9382b;--num:#33211a;--back:url(apr_back.jpg);--fade:86%;--shade:radial-gradient(58% 170px at 14% 70px,#120d0bb0 0,#120d0b80 55%,#120d0b00 100%),linear-gradient(#120d0ba0,#120d0b00 60px)}
+.apr main{--wheels:.262;--fit:.925}.apr .hol{color:#fff3dc}
+:root.may{--d:32 30 24;--deep:#201e18;--title:#22302a;--bn:#92231c;--paper:#f0e7cd;--holi:#a9c25a;--num:#262a1c;--back:url(may_back.jpg);--fade:86%;--g:44px;--shade:radial-gradient(50% 150px at 10% 84px,#f7f4e8e6 0,#f7f4e8c8 60%,#f7f4e800 100%),linear-gradient(#f7f4e8d8 0,#f7f4e8a8 36px,#f7f4e800 76px)}
+.may .when span{font-size:16px;margin-left:5px}
+@media (max-width:385px){.may .when{font-size:16px}.may .when span{font-size:14px}}
+.may main{--text:436px;--wheels:.452;--fit:.89}
+:root.jun{--d:24 24 25;--deep:#181819;--paper:#e9e2cf;--holi:#8db4bb;--num:#1f2a30;--back:url(jun_back.jpg);--fade:86%;--g:36px;--shade:radial-gradient(78% 78px at 22% 72px,#101416b8 0,#101416a0 55%,#10141600 100%),linear-gradient(#101416b0,#10141600 74px)}
+.jun main{--text:436px;--wheels:.388;--fit:.80}
+:root.jul{--d:24 27 30;--deep:#181b1e;--paper:#e6e2d3;--holi:#f0b92f;--num:#1f272c;--back:url(jul_back.jpg);--fade:86%;--g:36px;--shade:radial-gradient(92% 120px at 24% 84px,#12181cb0 0,#12181c90 55%,#12181c00 100%),linear-gradient(#12181cb8,#12181c50 90px,#12181c00 170px)}
+.jul main{--text:436px;--wheels:.488;--fit:.86}
+:root.aug{--d:23 28 19;--deep:#171c13;--paper:#efe6c9;--holi:#f0b52c;--num:#262a1a;--back:url(aug_back.jpg);--fade:86%;--g:36px;--shade:radial-gradient(92% 72px at 26% 80px,#10150cb8 0,#10150ca0 60%,#10150c00 100%),linear-gradient(#10150cb0,#10150c30 90px,#10150c00 150px)}
+.aug main{--text:436px;--wheels:.405;--fit:.80}
+:root.sep{--d:20 24 38;--deep:#141826;--paper:#ece3cf;--holi:#f0ae22;--num:#1c2234;--back:url(sep_back.jpg);--fade:84%;--shade:radial-gradient(84% 96px at 22% 82px,#0d101ac4 0,#0d101a9c 55%,#0d101a00 100%),linear-gradient(#0d101ab0,#0d101a30 80px,#0d101a00 140px)}
+.sep main{--wheels:.401;--fit:.73}
+:root.oct{--d:20 19 28;--deep:#14131c;--paper:#efe3cc;--holi:#c4312c;--num:#2a1c1c;--back:url(oct_back.jpg);--fade:88%;--shade:radial-gradient(70% 90px at 20% 84px,#0b0d16a0 0,#0b0d1670 55%,#0b0d1600 100%),linear-gradient(#0b0d1690,#0b0d1600 90px)}
+.oct main{--wheels:0.229;--fit:.945}.oct .pic{left:calc((100% - var(--w))*.75)}.oct .hol,.oct .grid .hol.sun{color:#fff3dc}.oct .q{font-size:min(6.35vw,26px)}
+:root.nov{--d:19 24 32;--deep:#131820;--paper:#e9e4d6;--holi:#ee9f3c;--num:#1c232c;--back:url(nov_back.jpg);--fade:80%;--g:20px;--shade:linear-gradient(#0c111866,#0c111800 150px)}
+.nov main{--text:436px;--wheels:.209;--fit:.62}
+:root.dec{--d:18 18 24;--deep:#121218;--paper:#ece4d2;--holi:#2f7a50;--num:#20222a;--back:url(dec_back.jpg);--fade:84%;--shade:radial-gradient(92% 100px at 28% 80px,#0a0a12c4 0,#0a0a12a0 58%,#0a0a1200 100%),linear-gradient(#0a0a12d0,#0a0a1240 90px,#0a0a1200 170px)}
+.dec main{--wheels:.380;--fit:.66}.dec .hol,.dec .grid .hol.sun{color:#fff3dc}
+@media (min-height:860px){:root.mar{--shade:radial-gradient(84% 180px at 20% 84px,#f6f1e7d6 0,#f6f1e7b4 58%,#f6f1e700 100%),linear-gradient(#f6f1e7d0 0,#f6f1e7b0 38px,#f6f1e700 80px)}}
+html{background:var(--deep) var(--back) center/cover fixed}body{background:none}
+main{--h:max(100svh,780px);--text:400px;--wheels:.3698;--w:max(min(100vw,480px),calc((var(--h) - var(--text))*var(--fit,.837)));position:relative;height:var(--h);max-width:480px;margin:auto;overflow:hidden;background:var(--deep)}
+/* the vehicles' wheels always sit just above the text; the picture then fades into the road. --rows, --text and --wheels change per month */
+.pic{position:absolute;left:calc(50% - var(--w)/2);width:var(--w);bottom:calc(var(--text) - var(--w)*var(--wheels))}
+.pic img{display:block;width:100%;-webkit-mask-image:linear-gradient(#000 var(--fade,76%),#0000 99%);mask-image:linear-gradient(#000 var(--fade,76%),#0000 99%)}
+main::after{content:"";position:absolute;inset:0;pointer-events:none;background:var(--shade),linear-gradient(0deg,rgb(var(--d)) 0,rgb(var(--d)) calc(210px + var(--g,0px)),rgb(var(--d)/.62) calc(345px + var(--g,0px)),rgb(var(--d)/0) calc(412px + var(--g,0px)))}
+.col{position:relative;z-index:1;height:100%;padding:14px 18px 18px;display:flex;flex-direction:column}
+.top,h1,.when{color:var(--title)}
+.top{display:flex;justify-content:space-between;font-size:14px;font-weight:500}
+h1{font-size:62px;line-height:1;margin-top:10px}
+.when i{font-style:normal}
+.when{font-size:18px;font-weight:500;margin-top:2px}.when span{margin-left:8px;color:var(--bn)}
+.q{font-size:clamp(24px,6.9vw,29px);line-height:1.15;margin:auto 0 0}
+.who{font-size:15px;margin:4px 0 16px;color:#ffe2ae}
+.grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));grid-template-rows:20px repeat(var(--rows),minmax(0,1fr));row-gap:5px;height:230px}
+.grid b{font-size:13px;font-weight:500;text-align:center;line-height:17px;color:#e6dacb}
+/* one strip of tickets a week: punched at both ends, perforated between days */
+.grid span{--p:var(--paper);--l:#0000 0;--r:#0000 0;position:relative;display:grid;place-items:center;color:var(--num);font-weight:600;font-size:17px;line-height:1;background:var(--p)}
+.grid span+span:not(.a){border-left:2px dotted rgb(var(--d)/.5);background-clip:border-box}
+.grid .a{-webkit-mask:radial-gradient(circle at 0 50%,#0000 5px,#000 5.5px);mask:radial-gradient(circle at 0 50%,#0000 5px,#000 5.5px)}
+.grid .z{-webkit-mask:radial-gradient(circle at 100% 50%,#0000 5px,#000 5.5px);mask:radial-gradient(circle at 100% 50%,#0000 5px,#000 5.5px)}
+.grid em{font:600 9.5px/8.5px "Hind Siliguri",sans-serif;text-align:center;letter-spacing:-.01em}
+.grid .t{align-content:center;row-gap:2px;font-size:15px;line-height:14px}.grid .t.z{padding-right:6px}
+/* a very long name: smaller type, and the punched hole moves up beside the number */
+.grid .lg em{font-size:min(8px,2vw);letter-spacing:-.035em}.grid .lg.z{padding-right:0;-webkit-mask:radial-gradient(circle at 100% 25%,#0000 5px,#000 5.5px);mask:radial-gradient(circle at 100% 25%,#0000 5px,#000 5.5px)}
+.grid .l3{row-gap:1px;font-size:14px;line-height:12px}.grid .l3 em{font-size:min(7.7px,1.93vw);line-height:7.8px}
+.grid .sun{color:#a81a28}.grid .hol{--p:var(--holi)}
+.grid .on{--p:#0000;color:var(--ink);font-size:20px}
+.grid i{position:absolute;right:4px;top:4px;width:8px;height:8px;border-radius:50%;border:1.5px solid var(--num);background:#fff}.grid .new i{background:var(--num)}.grid .sun i{right:auto;left:4px;top:3px;width:7px;height:7px}.grid .sun.hol{color:#8f1420}
+.fine{position:absolute;right:18px;bottom:5px;margin:0;font-size:8px;line-height:9px;color:#cdbfb099}
+.bar{margin-top:7px;display:flex;justify-content:space-between}
+.bar button,.x{min-height:44px;font-size:16px;font-weight:500}.bar span,.x span{border-bottom:1px solid var(--gold);padding-bottom:2px}
+</style>
+<main id="page"><div class="pic"><img id="pic" src="scene.jpg" alt=""></div>
+<div class="col"><div class="top"><span>One Year, One Day, 2027</span><span>Arpan Dastidar</span></div>
+<h1 id="name">January</h1><div class="when"><i id="hour">Winter dawn</i> <span lang="bn" id="bn"></span></div>
+<p class="q" id="q"></p><p class="who" id="who"></p>
+<div class="grid" id="grid" role="img"></div>
+<div class="bar"><button id="bWall"><span>Wallpaper</span></button><button id="bHome"><span>Add to Home Screen</span></button><button id="bAll"><span>All months</span></button></div><p class="fine">AI assisted visuals</p></div></main>
+<style>
+dialog{border:0;padding:0;color:var(--ink);background:var(--deep);width:min(100%,480px);max-width:none;max-height:100svh;margin:auto auto 0;overflow:auto}
+dialog::backdrop{background:#0c0a09cc}
+.in{padding:10px 18px 24px}
+.hd{display:flex;justify-content:space-between;align-items:center;gap:16px}
+.in h2{font-size:28px;line-height:1.1}.in p{margin:8px 0 14px;max-width:44ch}
+#wall{display:block;height:min(74svh,844px);width:auto;max-width:100%;margin:4px auto 0;-webkit-touch-callout:default;border:6px solid #f4ead2}
+#dAll{height:100svh;background:#211c19}
+#dHome p{margin:0}#dHome .app{display:flex;gap:14px;align-items:center;margin:14px 0 20px}#dHome .app img{border-radius:14px;flex:none}#dHome .app b{font-size:18px;font-weight:600}
+#dHome h3{font-size:16px;font-weight:600;margin:0 0 4px;color:#ffe2ae}#dHome ol{margin:0 0 20px;padding-left:22px}#dHome li{padding:4px 0 4px 4px}
+#add{display:block;width:100%;min-height:48px;margin:0 0 20px;background:var(--gold);color:#211c19;font-weight:600}#add[hidden]{display:none}#inapp{margin-bottom:20px!important}
+#dAll .top{color:var(--ink);align-items:center;padding:0 18px;height:58px}#dAll .x{color:var(--ink)}
+/* one ticket for the year: a stub, a perforation, then the day hour by hour */
+.tk{margin:0 18px;height:calc(100svh - 104px);min-height:640px;color:#211c19;display:flex;flex-direction:column;background:radial-gradient(circle at 0 88px,#0000 7px,#ecdcb6 7.5px) left/51% 100% no-repeat,radial-gradient(circle at 100% 88px,#0000 7px,#ecdcb6 7.5px) right/51% 100% no-repeat}
+.tk header{flex:none;height:88px;padding:17px 16px 0;position:relative}.tk header::after{content:"";position:absolute;left:10px;right:10px;bottom:-1px;border-top:2px dotted #211c1999}
+.tk h2{font-size:31px;line-height:1}.tk header p{margin:7px 0 0;font-size:14px;line-height:1.2}
+#ms{flex:1;display:flex;flex-direction:column;padding:11px 0 12px}
+#ms button{flex:45 1 0;display:grid;grid-template-columns:108px minmax(0,1fr) auto;align-items:center;padding:0 16px;text-align:left;font-size:14px;color:#211c19;position:relative}
+#ms button.shut{color:#6b5b43}
+#ms b{font:400 19px/1 "Rozha One",Georgia,serif}
+#ms .now{flex:74 1 0;background:#eab13c;grid-template-columns:minmax(0,1fr);align-content:center;row-gap:6px;padding-right:130px}
+#ms .now b{font-size:25px}#ms .now img{position:absolute;right:0;top:0;width:112px;height:100%;object-fit:cover}
+#lock{margin:0 18px;height:46px;display:flex;align-items:center;font-size:14px;color:#e6dacb}
+</style>
+<dialog id="dWall" aria-labelledby="t2"><div class="in"><div class="hd"><h2 id="t2">Your lock screen</h2><button class="x" data-x><span>Close</span></button></div><p>Press and hold the picture to save it.</p><img id="wall" src="wall.jpg" alt=""></div></dialog>
+<dialog id="dHome" aria-labelledby="t4"><div class="in"><div class="hd"><h2 id="t4">Keep it handy</h2><button class="x" data-x><span>Close</span></button></div>
+<div class="app"><img src="icon-180.png" alt="" width="64" height="64"><p><b>2027 Calendar</b><br>It will sit among your apps under this name.</p></div>
+<button id="add" hidden>Add it now</button>
+<p id="inapp" hidden>First open this page in your phone’s own browser. Use the menu here and choose Open in browser.</p>
+<div id="ios"><h3>On an iPhone</h3><ol><li>Tap Share. If you can’t see it, tap the three dots first.</li><li>Choose Add to Home Screen.</li><li>Tap Add.</li></ol></div>
+<div id="droid"><h3>On Android</h3><ol><li>Tap the three dots at the top of Chrome.</li><li>Choose Add to Home screen.</li><li>Tap Install or Add.</li></ol></div></div></dialog>
+<dialog id="dAll" aria-labelledby="t3"><div class="top"><span>One Year, One Day, 2027</span><button class="x" data-x><span>Close</span></button></div><div class="tk"><header><h2 id="t3">Valid for one day</h2><p>1 January to 31 December 2027</p></header><div id="ms"></div></div><p id="lock" aria-live="polite"></p></dialog>
+<script>
+{
+const $=i=>document.getElementById(i);
+// days, lead = blank days before the 1st (weeks start on Monday). Moon dates are in Indian time.
+const PAGES=[
+ {key:'jan',name:'January',hour:'Winter dawn',bn:'শীতের ভোর',pic:'scene.jpg',at:'70% 79%',wall:'wall.jpg',
+  alt:'A yellow taxi overtaking an old cream and blue tram on Howrah Bridge at dawn, in the style of a 1980s print',
+  q:['“Everyone overtakes me.','Nobody gets a better view.”'],who:'The tram, crossing Howrah Bridge, 1980s',
+  days:31,lead:4,rows:5,hol:[1,23,26],moon:{8:'new',22:'full'},tag:{1:'New Year',8:'New moon',22:'Full moon',23:'Netaji Jayanti',26:'Republic Day'}},
+ {key:'feb',name:'February',hour:'Misty early morning',bn:'যাই যাই শীত',pic:'feb.jpg',at:'50% 47%',wall:'feb_wall.jpg',
+  alt:'The dome of the Victoria Memorial rising out of thick morning mist over the Maidan',
+  q:['“Every morning I steal','the Victoria. By nine,','I have to give it back.”'],who:'The mist, at the Victoria Memorial, Kolkata',
+  days:28,lead:0,rows:4,hol:[11,21],moon:{6:'new',21:'full'},tag:{6:'New moon',11:'Saraswati Puja',21:'International|Mother|Language Day'}},
+ {key:'mar',name:'March',hour:'Spring morning',bn:'রংমাখা সকাল',pic:'mar.jpg',at:'70% 78%',wall:'mar_wall.jpg',
+  alt:'A man reading a newspaper on the red ledge of an old orange house in a Kolkata lane, with pink colour powder on the road',
+  q:['“They sit on me and solve','the world’s problems.','The world hasn’t noticed.”'],who:'The rowak, the ledge outside an old Kolkata house',
+  days:31,lead:0,rows:5,hol:[6,10,22,23,26],moon:{8:'new',22:'full'},tag:{6:'Maha Shivratri',8:'New moon',10:'Eid-ul- Fitr',22:'Dol Jatra',23:'Holi',26:'Good Friday'}},
+ {key:'apr',name:'April',hour:'Warm late morning',bn:'নতুন খাতা',pic:'apr.jpg',at:'50% 72%',wall:'apr_wall.jpg',
+  alt:'A small clay cup of milky tea steaming on a wooden bench, with two men leaning in to talk behind it',
+  q:['“I live for five minutes.','The gossip is worth it.”'],who:'The bhar, a clay tea cup used once, then broken',
+  days:30,lead:3,rows:5,hol:[14,15,19],moon:{7:'new',21:'full'},tag:{7:'New moon',14:'Ambedkar Jayanti',15:'Poila Boishakh',19:'Mahavir Jayanti',21:'Full moon'}},
+ {key:'may',name:'May',hour:'Summer noon',bn:'কাঠফাটা রোদ',pic:'may.jpg',at:'50% 62%',wall:'may_wall.jpg',
+  alt:'A coconut seller squinting through the spray as he slices open a green coconut beside his cart, on an old Kolkata street',
+  q:['“I don’t open up easily.','In May, everybody tries.”'],who:'The daab, a green coconut, Kolkata’s summer drink',
+  days:31,lead:5,rows:6,hol:[1,9,17,20],moon:{6:'new',20:'full'},tag:{1:'May Day',6:'New moon',9:'Rabindra Jayanti',17:'Eid-ul- Zuha',20:'Buddha Purnima'}},
+ {key:'jun',name:'June',hour:'First rain',bn:'অবশেষে বৃষ্টি',pic:'jun.jpg',at:'20% 55%',wall:'jun_wall.jpg',
+  alt:'A bookseller reading among stacks of old books in his roadside stall while a man with a black umbrella walks past in the rain',
+  q:['“Someone wrote ‘forever’','inside me. I cost','forty rupees now.”'],who:'A second-hand book store, College Street, Kolkata',
+  days:30,lead:1,rows:5,hol:[10,16],moon:{5:'new',19:'full'},tag:{5:'New moon',10:'Jamai Shashti',16:'Muharram',19:'Full moon'}},
+ {key:'jul',name:'July',hour:'Monsoon afternoon',bn:'আজ খিচুড়ি হোক',pic:'jul.jpg',at:'50% 56%',wall:'jul_wall.jpg',
+  alt:'A yellow Ambassador taxi throwing up water as it drives through a flooded Kolkata road, with a blue bus behind it',
+  q:['“I’ve refused half this city.','One shower and they all','want me back.”'],who:'The yellow taxi, on a flooded Kolkata road',
+  days:31,lead:3,rows:5,hol:[5],moon:{4:'new',18:'full'},tag:{4:'New moon',5:'Rath Yatra',18:'Full moon'}},
+ {key:'aug',name:'August',hour:'Humid late afternoon',bn:'কাদামাঠের বিকেল',pic:'aug.jpg',at:'48% 60%',wall:'aug_wall.jpg',
+  alt:'A player in mid-air doing an overhead kick on a waterlogged field, with an old red and gold scarf tied round a bamboo goalpost',
+  q:['“He never washes me.','The luck might come off.”'],who:'The lucky scarf, Kolkata Maidan, after the rain',
+  days:31,lead:6,rows:6,hol:[15,17],moon:{2:'new',17:'full'},tag:{2:'New moon',15:'Independence Day',17:'Raksha Bandhan'}},
+ {key:'sep',name:'September',hour:'Autumn golden hour',bn:'পুজো আসছে',pic:'sep.jpg',at:'55% 58%',wall:'sep_wall.jpg',
+  alt:'An artisan’s hand painting the eyes of an unfinished yellow clay idol in a Kumartuli workshop',
+  q:['“Paint my eyes last.','I want to be surprised.”'],who:'The idol, Kumartuli, weeks before Puja',
+  days:30,lead:2,rows:5,hol:[17,29],moon:{30:'new',16:'full'},tag:{16:'Full moon',17:'Vishwakarma Puja',29:'Mahalaya',30:'New moon'}},
+ {key:'oct',name:'October',hour:'Festival dusk',bn:'ঢাকে কাঠি',pic:'oct.jpg',at:'60% 62%',wall:'oct_wall.jpg',
+  alt:'A dhaaki beating his large feathered drum in front of a lit Durga Puja pandal at dusk',
+  q:['“I’m quiet for eleven months.','You’d be loud too.”'],who:'The dhaak, Durga Puja, Kolkata',
+  days:31,lead:4,rows:5,hol:[2,6,7,8,9,10,15,28,29,31],moon:{15:'full',29:'new'},tag:{2:'Gandhi Jayanti',6:'Maha Saptami',7:'Maha Ashtami',8:'Maha Nabami',9:'Maha|Nabami,|Dussehra',10:'Vijaya Dashami',15:'Lakshmi Puja',28:'Kali Puja',29:'Diwali',31:'Bhai Phonta'}},
+ {key:'nov',name:'November',hour:'Late autumn evening',bn:'হিম পড়ছে',pic:'nov.jpg',at:'30% 74%',wall:'nov_wall.jpg',
+  alt:'A nearly full moon rising between two blocks of flats in Kolkata, with a few windows lit',
+  q:['“People ask me when','they’ll get married.','I am a rock.”'],who:'The moon, over a Kolkata terrace',
+  days:30,lead:0,rows:5,hol:[4,14],moon:{14:'full',28:'new'},tag:{4:'Chhath Puja',14:'Guru|Nanak|Jayanti',28:'New moon'}},
+ {key:'dec',name:'December',hour:'Winter night',bn:'বড়দিনের আলো',pic:'dec.jpg',at:'46% 82%',wall:'dec_wall.jpg',
+  alt:'A yellow Ambassador taxi waiting under the Christmas lights on Park Street at night',
+  q:['“We’re the same every year.','You still look up.”'],who:'The lights, Park Street, Christmas',
+  days:31,lead:2,rows:5,hol:[25,31],moon:{13:'full',28:'new'},tag:{13:'Full moon',25:'Christmas Day',28:'New moon',31:'New Year’s|Eve'}}];
+const now=new Date();
+function show(n){
+ const m=PAGES[n],today=now.getFullYear()===2027&&now.getMonth()===n?now.getDate():0;
+ document.documentElement.className=m.key;$('page').style.setProperty('--rows',m.rows);$('grid').style.height={4:'196px',6:'268px'}[m.rows]||'';
+ $('pic').src=m.pic;$('pic').alt=m.alt;$('name').textContent=m.name;$('hour').textContent=m.hour;$('bn').textContent=m.bn;
+ $('q').innerHTML=m.q.join('<br>');$('who').textContent=m.who;
+ $('wall').src=m.wall;$('wall').alt=m.name+' lock screen picture';
+ $('grid').setAttribute('aria-label',m.name+' 2027. '+Object.entries(m.tag).map(([d,t])=>d+' '+t.replaceAll('|',' ').replace('- ','-')).join(', '));
+ $('grid').innerHTML=[...'MTWTFSS'].map(d=>`<b>${d}</b>`).join('')+Array.from({length:m.days},(_,i)=>{
+  const d=i+1,p=(i+m.lead)%7,c=[(p===0||d===1)&&'a',(p===6||d===m.days)&&'z',p===6&&'sun',m.hol.includes(d)&&'hol',m.moon[d],m.tag[d]&&'t',/\w{11}/.test(m.tag[d]||'')&&'lg',(m.tag[d]||'').includes('|')&&'l3',d===today&&'on'].filter(Boolean).join(' ');
+  return `<span class="${c}"${i?'':` style="grid-column:${m.lead+1}"`}>${d}${m.tag[d]?`<em>${(m.tag[d].includes('|')?m.tag[d].replaceAll('|','<br>'):m.tag[d].replace(' ','<br>'))}</em>`:''}${m.moon[d]?'<i></i>':''}</span>`}).join('');
+ list(n);scrollTo(0,0)}
+document.querySelectorAll('[data-x]').forEach(b=>b.onclick=()=>b.closest('dialog').close());
+document.querySelectorAll('dialog').forEach(d=>d.onclick=e=>{if(e.target===d)d.close()});
+$('bWall').onclick=()=>$('dWall').showModal();$('bAll').onclick=()=>{$('lock').textContent=next();$('dAll').showModal()};
+// the hours follow Kolkata's own sunrise and sunset
+const Y=[['January','Winter dawn','6.15 am'],['February','Misty early morning','7.00 am'],['March','Spring morning','8.30 am'],['April','Warm late morning','10.30 am'],['May','Summer noon','12 noon'],['June','First rain','2.00 pm'],['July','Monsoon afternoon','3.30 pm'],['August','Humid late afternoon','4.30 pm'],['September','Autumn golden hour','5.00 pm'],['October','Festival dusk','5.30 pm'],['November','Late autumn evening','7.30 pm'],['December','Winter night','11.00 pm']];
+const next=()=>PAGES.length<12?`Tap an open month. ${Y[PAGES.length][0]} opens on 1 ${Y[PAGES.length][0]}.`:'Tap any month.';
+function list(n){$('ms').innerHTML=Y.map(([m,p,h],i)=>i===n?`<button class="now" data-i="${i}" aria-current="true"><b>${m}</b><span>${p}, ${h}</span><img src="${PAGES[i].pic}" alt="" style="object-position:${PAGES[i].at}"></button>`:`<button data-i="${i}" class="${PAGES[i]?'':'shut'}"><b>${m}</b><span>${p}</span><span>${h}</span></button>`).join('');$('lock').textContent=next()}
+$('ms').onclick=e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i;if(PAGES[i]){location.hash=PAGES[i].key;$('dAll').close()}else $('lock').textContent=`${Y[i][0]} opens on 1 ${Y[i][0]}.`};
+// opens on the current month of 2027; before and after that year, on January
+const home=()=>now.getFullYear()===2027?now.getMonth():0;
+const go=()=>{const i=PAGES.findIndex(p=>'#'+p.key===location.hash);show(i<0?home():i)};
+// left open on the home screen overnight: come back to today
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&new Date().toDateString()!==now.toDateString())location.replace(location.pathname+location.search)});
+// Add to Home Screen: Android can offer it in one tap; an iPhone only allows it from its own Share menu
+let ask;addEventListener('beforeinstallprompt',e=>{e.preventDefault();ask=e;$('add').hidden=false});
+{const ua=navigator.userAgent,ios=/iPhone|iPad|iPod/.test(ua),dr=/Android/.test(ua);
+ if(ios)$('droid').hidden=true;if(dr)$('ios').hidden=true;$('inapp').hidden=!/FBAN|FBAV|Instagram|LinkedInApp/.test(ua);
+ if(matchMedia('(display-mode: standalone)').matches||navigator.standalone)$('bHome').hidden=true}
+$('bHome').onclick=()=>$('dHome').showModal();
+$('add').onclick=async()=>{if(!ask)return;ask.prompt();const c=await ask.userChoice;ask=null;$('add').hidden=true;if(c.outcome==='accepted'){$('dHome').close();$('bHome').hidden=true}};
+addEventListener('hashchange',go);go();
+}
+// keeps the calendar on the phone: once it is on the home screen, all twelve months open without internet
+if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').then(()=>navigator.serviceWorker.ready).then(r=>{if(matchMedia('(display-mode: standalone)').matches||navigator.standalone)r.active.postMessage('keep')}).catch(()=>{});
+</script></body></html>
