@@ -262,7 +262,7 @@ document.documentElement.classList.add('hint');fit();addEventListener('hashchang
 // keeps the calendar on the phone: once it is on the home screen, all twelve months open without internet
 if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').then(()=>navigator.serviceWorker.ready).then(r=>{if(matchMedia('(display-mode: standalone)').matches||navigator.standalone)r.active.postMessage('keep')}).catch(()=>{});
 // counts visits once the page is up; ?ref=linkedin and the like say where the link was shared
-window.goatcounter={path:'/2027-calendar',title:'2027 Calendar',referrer:matchMedia('(display-mode: standalone)').matches||navigator.standalone?'Home Screen':(new URLSearchParams(location.search).get('ref')||document.referrer)};
+window.goatcounter={path:'/2027-calendar',title:'2027 Calendar',referrer:matchMedia('(display-mode: standalone)').matches||navigator.standalone?'Home Screen':(new URLSearchParams(location.search).get('ref')||document.referrer||'WhatsApp or direct')};
 const counter=()=>{const s=document.createElement('script');s.async=true;s.dataset.goatcounter='https://akd-ccu.goatcounter.com/count';s.src='https://gc.zgo.at/count.js';document.head.append(s)};
 if(document.readyState==='complete')counter();else addEventListener('load',counter);
 </script></body></html>
